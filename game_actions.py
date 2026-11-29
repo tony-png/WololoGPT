@@ -27,7 +27,8 @@ class GameActions:
     def select_all_castles_create_unique_unit():
         """Select all Castles and create one unique unit"""
         if GameActions.castle_unit_creation_enabled:
-            time.sleep(0.1)
+            time.sleep(0.05)
+            keyboard.press('esc')
             keyboard.press('ctrl')
             keyboard.press('shift')
             keyboard.press_and_release('c')  # Select all Castles
